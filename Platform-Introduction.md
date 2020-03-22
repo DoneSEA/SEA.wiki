@@ -6,7 +6,7 @@ SEA的FPGA部分，属于xilinx芯片，采用Vivado系列软件进行开发。
 
 ### Vivado IDE介绍
 
-![](/Images/Vivado-IDE.jpg)
+![](Images/Vivado-IDE.jpg)
 
 Vivado IDE将寄存器传输级（Register-Transfer Level，RTL）的电路设计和基于IP核的系统级设计集成在一个设计环境中，并提供IP集成器和IP封装器等高效的设计工具，用户可以直接调用套件提供的IP核，也可以根据自身需求编写RTL代码，利用IP封装器封装后直接例化使用。
 
@@ -14,7 +14,7 @@ Vivado IDE将寄存器传输级（Register-Transfer Level，RTL）的电路设�
 
 ### Vivado HLS介绍
 
-![](/Images/Vivado-HLS.jpg)
+![](Images/Vivado-HLS.jpg)
 
 Vivado HLS是一种算法级的设计工具，支持C或C++等高级编程语言。
 
@@ -22,7 +22,7 @@ Vivado HLS是一种算法级的设计工具，支持C或C++等高级编程语言
 
 ### Xilinx SDK介绍
 
-![](/Images/Xilinx-SDK.png)
+![](Images/Xilinx-SDK.png)
 
 SDK是基于Eclipse平台开发的软件设计工具。
 
@@ -34,7 +34,7 @@ SDK内部配备各种软件调试工具，支持断点设置、单步调试以�
 
 ### Arduino IDE软件介绍
 
-![](/Images/Arduino-IDE.jpg)
+![](Images/Arduino-IDE.jpg)
 
 Arduino集成开发环境（Arduino IDE）包含了一个用于写代码的文本编辑器、一个消息区、一个文本控制台以及一个带有常用功能按钮和文本菜单的工具栏。
 
