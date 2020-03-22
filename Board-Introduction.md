@@ -1,3 +1,3 @@
 # 主板介绍
-![](/Examples/Images/ADC-IP.png)
+![](/Images/SEA.jpg)
 # 扩展板介绍
