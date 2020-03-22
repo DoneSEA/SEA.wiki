@@ -85,20 +85,78 @@ SEA主板，采用xc7s15ftgb196-1作为FPGA芯片。
 |	Button	|	FPGA_IO10	|	Button One	|	C3	|
 |	Button	|	FPGA_IO11	|	Button Two	|	M4	|
 
+### Arduino Compatible Interface Pin
+
+|	FPGA Pin Name	|	FPGA Pin Number	|	Arduino R3 Interface	|
+| ----------------- | ----------------- | ------------------------- |
+|	AR_D0/Rx	|	A12	|	PD0/D0/Rx	|
+|	AR_D1/Tx	|	C12	|	PD1/D1/Tx	|
+|	AR_D2	|	A10	|	PD2/D2/INT0	|
+|	AR_D3	|	B6	|	PD3/D3/INT1/PWM	|
+|	AR_D4	|	A5	|	PD4/D4	|
+|	AR_D5	|	B5	|	PD5/D5/PWM	|
+|	AR_D6	|	A4	|	PD6/D6/PWM	|
+|	AR_D7	|	A3	|	9D7/D7	|
+|	AR_D8	|	B3	|	PB0/D8	|
+|	AR_D9	|	A2	|	PB1/D9/PWM	|
+|	AR_D10	|	B2	|	PB2/D10/SS/PWM	|
+|	AR_D11	|	B1	|	PB3/D11/MOSI/PWM	|
+|	AR_D12	|	H1	|	PB4/D12/MISO	|
+|	AR_D13	|	H2	|	PB5/D13/SCK	|
+|	AR_MISO	|	L5	|	SPI_MISO	|
+|	AR_SCK	|	H13	|	SPI_SCK	|
+|	AR_RESET	|	K4	|	SPI_REST	|
+|	AR_MOSI	|	M5	|	SPI_MOSI	|
+
+### Reserved IO Pin
+
+|	Reserved IO Pin Name	|	I/O	|
+| ------------------------- | ----- |
+|	FPGA_IO0	|	N14	|
+|	FPGA_IO1	|	M14	|
+|	FPGA_IO2	|	C4	|
+|	FPGA_IO3	|	B13	|
+|	FPGA_IO4	|	N10	|
+|	FPGA_IO5	|	M10	|
+|	FPGA_IO6	|	B14	|
+|	FPGA_IO7	|	D3	|
+|	FPGA_IO8	|	P5	|
+|	FPGA_IO9	|	E11	|
+
 # 扩展板介绍
 
 ## 数电扩展板
 
 ### 实物图
 
+后续补充....
+
 ### 模块
 
+* 1个四位共阳数码管
+* 7个红色LED
+* 6个拨动开关
+* 2个IIC接口的64k存储的EEPROM
+
 ### 引脚
+
+后续补充....
 
 ## 摇杆扩展板
 
 ### 实物图
 
+后续补充....
+
 ### 模块
 
+* 1个HC-05蓝牙
+* 2个模拟量输出摇杆
+* 1个四输入12位精度ADC
+* 4个方向按键
+* 4个功能按键
+* 2个特殊按键
+
 ### 引脚
+
+后续补充....
