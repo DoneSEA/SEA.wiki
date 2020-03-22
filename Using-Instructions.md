@@ -19,11 +19,11 @@
 
 ## USB驱动
 
-通过Type-C线，将SEA连接至电脑，如果设备管理器中未找到该端口或未识别，则需要安装cp2102的驱动，目前只提供[windows版本的驱动]()。
+通过Type-C线，将SEA连接至电脑，如果设备管理器中未找到该端口或未识别，则需要安装cp2102的驱动，目前只提供[windows版本的驱动](https://github.com/DoneSEA/SEA.github.io/tree/master/Downloads/USB-Drivers)。
 
 ## 固件烧写
 
-如果需要更换ESP32的库文件或者是无法下载时(未烧写固件)，需要进行固件烧写。固件烧写，利用[flash_download_tools_v3.6.7.exe软件]()，按照[SEA-Tutorial-Book]()的指导，进行固件烧写。
+如果需要更换ESP32的库文件或者是无法下载时(未烧写固件)，需要进行固件烧写。固件烧写，利用[flash_download_tools_v3.6.7.exe软件](https://github.com/DoneSEA/SEA.github.io/tree/master/Downloads/Softwares/Softwares-for-ESP32-firmware)，按照[SEA-Tutorial-Book]()的指导，进行固件烧写。
 
 ## FPGA的bit文件脱机下载
 
@@ -31,7 +31,7 @@
 
 在进行FPGA调试时，可选择JTAG方式进行下载。
 
-在进行应用测试时，需要用到ESP32，与FPGA通信，进行Bit文件的烧写。需要烧写的bit文件存放在SD卡中，SD卡的文件有一定格式，我们给出了[参考的SD卡文件格式]()。在开机上电时，ESP32通过读取SD卡文件，然后利用SPI接口将数据传输给FPGA进行bit文件加载，这样就完成了开机自启动。
+在进行应用测试时，需要用到ESP32，与FPGA通信，进行Bit文件的烧写。需要烧写的bit文件存放在SD卡中，SD卡的文件有一定格式，我们给出了[参考的SD卡文件格式](https://github.com/DoneSEA/SEA.github.io/tree/master/Downloads/Files-of-SD-card)。在开机上电时，ESP32通过读取SD卡文件，然后利用SPI接口将数据传输给FPGA进行bit文件加载，这样就完成了开机自启动。
 
 具体的操作方式，也可参照[SEA-Tutorial-Book]()。
 
