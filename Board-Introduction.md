@@ -1,3 +1,3 @@
 # 主板介绍
-![](/Images/SEA.jpg)
+![](https://github.com/DoneSEA/SEA/tree/master/Images/SEA.jpg)
 # 扩展板介绍
